@@ -1,0 +1,72 @@
+[
+ {
+  "file": "01_loaded_tea.mp4",
+  "title": "Loaded tea 10/10 (Stanley)",
+  "score": 9,
+  "account": 0,
+  "slot": "03:00",
+  "note": "Best pick. Very American cues (Stanley cup, drink-review format), text hook on screen from frame 1, fully clothed so it stays eligible for recommendations. Audio is almost silent (room noise only): add a trending sound.",
+  "sound": "Add a trending sound from Trends (holiday or Housewife / Love Me). Keep the music low so it feels natural.",
+  "caption": "loaded tea review: 10/10 🥤 not me romanticizing my afternoon drink again. more of me in my highlights 🔗"
+ },
+ {
+  "file": "02_what_every_girl_wants.mp4",
+  "title": "What every girl wants (meme format)",
+  "score": 8,
+  "account": 1,
+  "slot": "03:00",
+  "note": "Short (8 s) and loops well. Uses a US meme format (voiceover + 'What every girl wants:' clip), so it travels well in the US feed. Neckline is low: keep it as the only revealing clip of the day. Audio already loud (-15 LUFS), likely the meme sound baked in: keep the original audio.",
+  "sound": "Keep original audio.",
+  "caption": "men will never understand us and honestly that's the fun part 😌 link in my highlights 🔗"
+ },
+ {
+  "file": "03_brown_knit_dress.mp4",
+  "title": "Brown knit dress reveal",
+  "score": 8,
+  "account": 2,
+  "slot": "03:00",
+  "note": "Outfit reveal with a hat toss: fashion content, fully dressed, 'cozy girl' look that fits December. Audio is loud (-17 LUFS), probably music already: check it is a current sound, otherwise replace it.",
+  "sound": "If the baked-in sound is not trending, replace with Deck The Halls (Jazz) or December Magic.",
+  "caption": "it's giving cozy girl era 🤎 tell me which outfit is next. link in my highlights 🔗"
+ },
+ {
+  "file": "04_dr_pepper.mp4",
+  "title": "Car Dr Pepper so good",
+  "score": 7,
+  "account": 0,
+  "slot": "21:00",
+  "note": "US soda reference and text hook ('Car Dr pepper so good'). Weaker framing (face cut at the top) and 23 s long with a quiet track: trim to 10-12 s before posting if you can.",
+  "sound": "Add a light trending sound; original audio is almost silent.",
+  "caption": "car dr pepper > everything. tell me your go-to drink and i'll rate it 🥤 more in my highlights 🔗"
+ },
+ {
+  "file": "05_mirror_reset.mp4",
+  "title": "Bathroom mirror reset",
+  "score": 7,
+  "account": 1,
+  "slot": "21:00",
+  "note": "'Reset / clean with me' vibe is popular in the US, simple and safe. Audio is loud (-14 LUFS), probably a song already: check it is current.",
+  "sound": "Keep original if it is a current sound, otherwise December Magic.",
+  "caption": "reset era 🧼 mirror cleaned, mood fixed. link in my highlights if you want more 🔗"
+ },
+ {
+  "file": "06_cozy_pajamas.mp4",
+  "title": "Cozy pajamas",
+  "score": 6,
+  "account": 2,
+  "slot": "21:00",
+  "note": "Casual lounge look, soft mood, fully dressed. Weaker hook (no text) and audio is low: add a text hook in the first second and a trending sound.",
+  "sound": "Add Christmas Vibes or Coming Up Roses with a text overlay.",
+  "caption": "soft era ☁️ pajamas all day and no regrets. link in my highlights 🔗"
+ },
+ {
+  "file": "07_banana_chai.mp4",
+  "title": "Banana bread chai tea 10/10",
+  "score": 6,
+  "account": 0,
+  "slot": "15:00",
+  "note": "Same drink-review format as the best clip, good for the 15:00 slot (US morning). Careful: she is wrapped in a towel with bare shoulders and the tongue close-up can read as suggestive. Post it last, on one account only, or crop tighter on the cup.",
+  "sound": "Add a trending sound: original audio is very quiet.",
+  "caption": "banana bread chai tea: 10/10 ☕🍌 adding it to my holiday menu. more in my highlights 🔗"
+ }
+]
